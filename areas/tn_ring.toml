@@ -1,0 +1,64 @@
+schema_version = 1
+module = "tn_ring"
+
+# More light for the ring and for the back room, under the Enhanced lighting.
+
+[[light]]
+name = "taris-arena.ring-middle"
+at = [199.7, 100, 6.0]
+colour = [0.8, 0.8, 0.9]
+radius = 20.0
+
+[[light]]
+name = "taris-arena.ring-east"
+at = [209.5, 100, 4.6]
+colour = [0.75, 0.75, 0.85]
+radius = 11.0
+
+[[light]]
+name = "taris-arena.ring-west"
+at = [190, 100, 4.6]
+colour = [0.75, 0.75, 0.85]
+radius = 11.0
+
+[[light]]
+name = "taris-arena.ring-south"
+at = [199.7, 90.5, 4.6]
+colour = [0.75, 0.75, 0.85]
+radius = 11.0
+
+[[light]]
+name = "taris-arena.ring-north"
+at = [199.7, 110, 4.6]
+colour = [0.75, 0.75, 0.85]
+radius = 11.0
+
+[[light]]
+name = "taris-arena.ring-south-east"
+at = [207, 93, 4.6]
+colour = [0.75, 0.75, 0.85]
+radius = 11.0
+
+[[light]]
+name = "taris-arena.ring-south-west"
+at = [192.5, 93, 4.6]
+colour = [0.75, 0.75, 0.85]
+radius = 11.0
+
+[[light]]
+name = "taris-arena.room-table"
+at = [110, 85.5, 4.0]
+colour = [1.7, 1.5, 1.2]
+radius = 12.0
+
+[[light]]
+name = "taris-arena.room-door"
+at = [110, 93.5, 3.6]
+colour = [1.0, 1.0, 1.1]
+radius = 8.0
+
+[[light]]
+name = "taris-arena.room-murga"
+at = [109.8, 77.5, 3.4]
+colour = [1.5, 1.1, 0.8]
+radius = 7.0

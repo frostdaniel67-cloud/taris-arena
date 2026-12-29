@@ -1,0 +1,15 @@
+[mod]
+id = "taris-arena"
+name = "Taris: Arena Nights"
+version = "1.0.0"
+game = "k1"
+engine_api = "0.4"
+description = "Adds night fights to the duel ring of Taris in KOTOR. A Duros in the cantina of the Lower City takes you up to the back room, with three rounds, random fights, fights to watch and bet on, a crowd and a shop. The aliens speak their own languages."
+authors = ["Danie"]
+redistributable = false
+
+[capabilities]
+areas = true
+maps = true
+assets = true
+records = true

@@ -1,0 +1,85 @@
+# Murga the Hutt, who runs the nights.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_murga"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 7, Active = "tn_c_03" },
+    { __struct_id = 1, Index = 6, Active = "tn_c_04" },
+    { __struct_id = 2, Index = 5, Active = "tn_c_05" },
+    { __struct_id = 3, Index = 4, Active = "tn_c_06" },
+    { __struct_id = 4, Index = 0, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: hello
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "Dunn sent you up? Good. I am Murga. By day this is my cousin Ajuur's room, and he sits on this very spot, and he talks about honour. At night I sit here, and I talk about money." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_grts_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 1: place
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "Ajuur's duels are one against one, with rules, and nobody dies. Do you know how many people on Taris want to watch that? Neither do I, because they are all here, with me." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_coml2_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 2: foes
+    { __struct_id = 2, Speaker = "", Listener = "", Text = { text = "First, the Lift Rats. The Black Vulkars threw them out for being too stupid, so think about that. Then, something from under the city. Then, if you are still walking, my own three. Nobody has met all three." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_quel_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 3: yes
+    { __struct_id = 3, Speaker = "", Listener = "", Text = { text = "Ha! You walk like somebody who still has all their teeth. Go and see Kessik, the Twi'lek in the middle of the room. He counts the credits, and he counts the bodies." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "tn_arena", QuestEntry = 15, Sound = "n_genhutt_hpyl_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 4: wait
+    { __struct_id = 4, Speaker = "", Listener = "", Text = { text = "You are still here? The ring is downstairs. Kessik is over there. The people want blood, and all of yours is still inside." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_quem_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 5: rats
+    { __struct_id = 5, Speaker = "", Listener = "", Text = { text = "The Lift Rats owed me for eleven drinks and a table. Now I have to break the table myself. Go and see Kessik. The next ones do not drink." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_lghm_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 6: beasts
+    { __struct_id = 6, Speaker = "", Listener = "", Text = { text = "Lockjaw! I had him since he was as small as a speeder! Do you know what it costs to get a rancor into a lift? Good. Then you know what you owe me. You will meet my three, little one." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_scrm_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 7: champ
+    { __struct_id = 7, Speaker = "", Listener = "", Text = { text = "My champion. I have lost three fighters, one rancor and a gang, and I have never been so rich. If you hear that something bad is coming to Taris, tell me first. I float slowly." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genhutt_lghm_", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: what
+    { __struct_id = 0, Listener = "", Text = { text = "What is this place?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 1, Active = "", IsChild = 0 },
+    ] },
+    # 1: foes
+    { __struct_id = 1, Listener = "", Text = { text = "Who would I fight?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 2: fight
+    { __struct_id = 2, Listener = "", Text = { text = "Put my name on the list." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 3: leave
+    { __struct_id = 3, Listener = "", Text = { text = "I'll have a look around first." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 4: r_close
+    { __struct_id = 4, Listener = "", Text = { text = "(Leave her to her cushions.)" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }

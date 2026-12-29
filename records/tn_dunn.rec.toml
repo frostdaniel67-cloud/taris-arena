@@ -1,0 +1,77 @@
+# Dunn, the Duros at the way to the back room, in the cantina of the Lower City.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_dunn"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 5, Active = "tn_c_01" },
+    { __struct_id = 1, Index = 4, Active = "tn_c_02" },
+    { __struct_id = 2, Index = 0, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: hello
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "You are looking at the door behind me. People who look at that door want one of two things. The washroom is on the other side." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gduros_comm1", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 1: what
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "Upstairs, in the Upper City, Ajuur the Hutt has a duel ring. One against one, very clean, very polite. At night he locks up and goes to sleep. His cousin has a key." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gduros_coml2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 2: who
+    { __struct_id = 2, Speaker = "", Listener = "", Text = { text = "Murga the Hutt. She has a back room, she has a crowd, and she has a lift that the Sith do not know about. She does not have rules. She is always short of fighters, for the usual reason." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gduros_coml1", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 3: invite
+    { __struct_id = 3, Speaker = "", Listener = "", Text = { text = "Then mind your head in the lift. Bring your friends, if you have any. And if Ajuur ever asks, you were never here, and neither was I." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "tn_arena", QuestEntry = 10, Sound = "n_gduros_coml2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 4: known
+    { __struct_id = 4, Speaker = "", Listener = "", Text = { text = "Back again, and in one piece. The lift is waiting." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gduros_coms1", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 5: champ
+    { __struct_id = 5, Speaker = "", Listener = "", Text = { text = "The champion! They stand up when you come in now. I have seen it. Even Murga tries." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gduros_comm2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 4, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: what
+    { __struct_id = 0, Listener = "", Text = { text = "What's behind the door?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 1, Active = "", IsChild = 0 },
+    ] },
+    # 1: who
+    { __struct_id = 1, Listener = "", Text = { text = "Who is this cousin?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 2: fight
+    { __struct_id = 2, Listener = "", Text = { text = "I can fight. Let me in." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 3: go
+    { __struct_id = 3, Listener = "", Text = { text = "Take me up." }, Script = "tn_a_01", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 4: bye
+    { __struct_id = 4, Listener = "", Text = { text = "Not now." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }

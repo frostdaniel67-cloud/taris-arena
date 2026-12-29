@@ -1,0 +1,16 @@
+# Dunn stands in Javyar's Cantina. The first record puts him there for a game that
+# has not visited the cantina yet. The second one gives the cantina a heartbeat,
+# which is empty in the game. It brings him into a saved game that has.
+[[records]]
+record = "k1:mod/tar_m03ae/git/m03ae"
+
+[records.fields."Creature List"]
+add = [
+  { __struct_id = 4, TemplateResRef = "tn_dunn", XPosition = 128.0, YPosition = 106.0, ZPosition = 0.0, XOrientation = 0.2588, YOrientation = 0.9659 },
+]
+
+[[records]]
+record = "k1:mod/tar_m03ae/ifo/module"
+
+[records.fields]
+Mod_OnHeartbeat = "tn_cantina_hb"

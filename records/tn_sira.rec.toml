@@ -1,0 +1,151 @@
+# Sira Dol, the Twi'lek who takes bets on fights to watch.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_sira"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 1, Active = "tn_c_21" },
+    { __struct_id = 1, Index = 2, Active = "tn_c_22" },
+    { __struct_id = 2, Index = 3, Active = "tn_c_23" },
+    { __struct_id = 3, Index = 4, Active = "tn_c_24" },
+    { __struct_id = 4, Index = 5, Active = "tn_c_25" },
+    { __struct_id = 5, Index = 0, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: hello
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "Sira Dol. The others want you to bleed for your credits. I only want you to stand still. They fight, you watch from the door, and if you have a good eye, you go home rich." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_grtm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 1: won
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "You have a good eye, and I have an empty purse. It is already in your pocket. Now you have to give me a chance to win it back." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_hpym", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 2: lost
+    { __struct_id = 2, Speaker = "", Listener = "", Text = { text = "Oh, that was painful to watch. Mostly for them, but also for you. I'm keeping the credits. Do you want to win them back?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_sadm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 3: draw
+    { __struct_id = 3, Speaker = "", Listener = "", Text = { text = "Nobody won. I hate it when that happens. You have your credits back, and I have nothing. Shall we find somebody who can finish a fight?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_coml2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 4: seen
+    { __struct_id = 4, Speaker = "", Listener = "", Text = { text = "Good, wasn't it? It is even better when it costs you something." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_lghm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 5: cheat
+    { __struct_id = 5, Speaker = "", Listener = "", Text = { text = "You do not walk into the ring when other people are fighting! That is the only rule I have! The fight is off, and I'm keeping your bet, if you had one." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_angl", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 6: how
+    { __struct_id = 6, Speaker = "", Listener = "", Text = { text = "I put two sides in the ring, red and blue. I tell you what each side pays. The better they are, the less you get. You stand in the doorway, and you do not help. If you walk into the ring, the bet is mine." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_coml1", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 7: card
+    { __struct_id = 7, Speaker = "", Listener = "", Text = { text = "On the red side, <CUSTOM1503>. On the blue side, <CUSTOM1504>. Red pays <CUSTOM1505> times your bet. Blue pays <CUSTOM1506> times. Who do you like?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_quel", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 4, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 5, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 6, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 8: onred
+    { __struct_id = 8, Speaker = "", Listener = "", Text = { text = "Red. Bold. How much?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_seds", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 7, Active = "tn_c_26", IsChild = 0 },
+        { __struct_id = 1, Index = 8, Active = "tn_c_27", IsChild = 0 },
+        { __struct_id = 2, Index = 9, Active = "tn_c_28", IsChild = 0 },
+        { __struct_id = 3, Index = 10, Active = "tn_c_29", IsChild = 0 },
+        { __struct_id = 4, Index = 11, Active = "", IsChild = 0 },
+        { __struct_id = 5, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 9: onblue
+    { __struct_id = 9, Speaker = "", Listener = "", Text = { text = "Blue. I had a feeling about you. How much?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_seds", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 7, Active = "tn_c_26", IsChild = 0 },
+        { __struct_id = 1, Index = 8, Active = "tn_c_27", IsChild = 0 },
+        { __struct_id = 2, Index = 9, Active = "tn_c_28", IsChild = 0 },
+        { __struct_id = 3, Index = 10, Active = "tn_c_29", IsChild = 0 },
+        { __struct_id = 4, Index = 11, Active = "", IsChild = 0 },
+        { __struct_id = 5, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 10: go
+    { __struct_id = 10, Speaker = "", Listener = "", Text = { text = "No more bets! Down, down, they're letting them out!" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gftwilek_angs", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: card
+    { __struct_id = 0, Listener = "", Text = { text = "Who's fighting next?" }, Script = "tn_a_18", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 7, Active = "", IsChild = 0 },
+    ] },
+    # 1: how
+    { __struct_id = 1, Listener = "", Text = { text = "How does this work?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 2: bye
+    { __struct_id = 2, Listener = "", Text = { text = "Maybe later." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 3: red
+    { __struct_id = 3, Listener = "", Text = { text = "I'll bet on red." }, Script = "tn_a_19", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 4: blue
+    { __struct_id = 4, Listener = "", Text = { text = "I'll bet on blue." }, Script = "tn_a_20", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 9, Active = "", IsChild = 0 },
+    ] },
+    # 5: free
+    { __struct_id = 5, Listener = "", Text = { text = "I only want to watch." }, Script = "tn_a_21", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 6: other
+    { __struct_id = 6, Listener = "", Text = { text = "Show me a different fight." }, Script = "tn_a_18", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 7, Active = "", IsChild = 0 },
+    ] },
+    # 7: b50
+    { __struct_id = 7, Listener = "", Text = { text = "[50 credits] That should do." }, Script = "tn_a_22", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 8: b100
+    { __struct_id = 8, Listener = "", Text = { text = "[100 credits] That should do." }, Script = "tn_a_23", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 9: b200
+    { __struct_id = 9, Listener = "", Text = { text = "[200 credits] That should do." }, Script = "tn_a_24", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 10: b500
+    { __struct_id = 10, Listener = "", Text = { text = "[500 credits] That should do." }, Script = "tn_a_25", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 11: none
+    { __struct_id = 11, Listener = "", Text = { text = "Nothing. I only want to watch." }, Script = "tn_a_21", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 12: step
+    { __struct_id = 12, Listener = "", Text = { text = "(Follow her to the doorway.)" }, Script = "tn_a_26", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }

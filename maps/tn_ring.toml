@@ -1,0 +1,18 @@
+schema_version = 1
+module = "tn_ring"
+title = "The Back Room"
+base = "tar_m02ae"
+entry = [110.0, 93.0, 0.0]
+entry_facing = 270.0
+
+[[room]]
+model = "m02ae_03a"
+from = [110.0, 70.0, 0.0]
+position = [110.0, 70.0, 0.0]
+yaw = 0.0
+
+[[room]]
+model = "m02ae_07a"
+from = [200.0, 70.0, 0.0]
+position = [200.0, 70.0, 0.0]
+yaw = 0.0

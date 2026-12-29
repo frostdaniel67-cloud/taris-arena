@@ -1,0 +1,182 @@
+# What the arena remembers. Every name is a row of globalcat.2da, which the game
+# needs before a script may use a number. The scripts tn_inc_*.nss say what each is.
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_12"
+[records.fields]
+name = "TN_TEEGO_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_13"
+[records.fields]
+name = "TN_TEEGO_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_14"
+[records.fields]
+name = "TN_TEEGO_14"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_15"
+[records.fields]
+name = "TN_TEEGO_15"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_16"
+[records.fields]
+name = "TN_TEEGO_16"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_17"
+[records.fields]
+name = "TN_TEEGO_17"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_18"
+[records.fields]
+name = "TN_TEEGO_18"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_19"
+[records.fields]
+name = "TN_TEEGO_19"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_20"
+[records.fields]
+name = "TN_TEEGO_20"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_21"
+[records.fields]
+name = "TN_TEEGO_21"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_22"
+[records.fields]
+name = "TN_TEEGO_22"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_23"
+[records.fields]
+name = "TN_TEEGO_23"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_24"
+[records.fields]
+name = "TN_TEEGO_24"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_TEEGO_25"
+[records.fields]
+name = "TN_TEEGO_25"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_KESSIK_20"
+[records.fields]
+name = "TN_KESSIK_20"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_KESSIK_21"
+[records.fields]
+name = "TN_KESSIK_21"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_KESSIK_22"
+[records.fields]
+name = "TN_KESSIK_22"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_KESSIK_23"
+[records.fields]
+name = "TN_KESSIK_23"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_KESSIK_24"
+[records.fields]
+name = "TN_KESSIK_24"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_KESSIK_25"
+[records.fields]
+name = "TN_KESSIK_25"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_12"
+[records.fields]
+name = "TN_SIRA_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_13"
+[records.fields]
+name = "TN_SIRA_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_14"
+[records.fields]
+name = "TN_SIRA_14"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_15"
+[records.fields]
+name = "TN_SIRA_15"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_16"
+[records.fields]
+name = "TN_SIRA_16"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_17"
+[records.fields]
+name = "TN_SIRA_17"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_18"
+[records.fields]
+name = "TN_SIRA_18"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_19"
+[records.fields]
+name = "TN_SIRA_19"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_20"
+[records.fields]
+name = "TN_SIRA_20"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/TN_SIRA_21"
+[records.fields]
+name = "TN_SIRA_21"
+type = "Number"

@@ -1,0 +1,243 @@
+# Kessik Vaan, the Twi'lek who runs the ring for Murga.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_kessik"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 0, Active = "tn_c_07" },
+    { __struct_id = 1, Index = 11, Active = "tn_c_01" },
+    { __struct_id = 2, Index = 6, Active = "tn_c_08" },
+    { __struct_id = 3, Index = 10, Active = "tn_c_09" },
+    { __struct_id = 4, Index = 4, Active = "tn_c_10" },
+    { __struct_id = 5, Index = 9, Active = "tn_c_11" },
+    { __struct_id = 6, Index = 2, Active = "tn_c_12" },
+    { __struct_id = 7, Index = 8, Active = "tn_c_06" },
+    { __struct_id = 8, Index = 1, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: ran
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "The door is for afterwards, champion. The round is off, the bet is gone, and the people in the stands are still laughing." }, Script = "tn_a_02", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_lghm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+    ] },
+    # 1: nolist
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "No name on the list, no fight. Talk to Murga first, on the cushions in the corner. You cannot miss her. People have tried." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_comm2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 25, Active = "", IsChild = 0 },
+    ] },
+    # 2: won1
+    { __struct_id = 2, Speaker = "", Listener = "", Text = { text = "Brakka Tull, flat on his face in the middle of Ajuur's lovely floor! I have waited two years to say that. Four hundred, as promised." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_lghm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 1, Active = "", IsChild = 0 },
+    ] },
+    # 3: paid1
+    { __struct_id = 3, Speaker = "", Listener = "", Text = { text = "Count it. I would. Now drink some water and sit down. The next ones came up in a cage, and they have not eaten since." }, Script = "tn_a_03", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "tn_arena", QuestEntry = 30, Sound = "n_gmtwilek_hpym", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 4: won2
+    { __struct_id = 4, Speaker = "", Listener = "", Text = { text = "You killed Lockjaw. You killed a rancor, in a room with one door. Seven hundred, and I will buy you a drink out of my own pocket. That has never happened." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_lghm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 5: paid2
+    { __struct_id = 5, Speaker = "", Listener = "", Text = { text = "Now it gets serious. Murga has three of her own. Dral is a Mandalorian who will not go home. Grarrk is a Wookiee who cannot. And the third one collects hands. A thousand credits, and the prize on the wall." }, Script = "tn_a_04", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "tn_arena", QuestEntry = 50, Sound = "n_gmtwilek_coml3", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 5, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 6: won3
+    { __struct_id = 6, Speaker = "", Listener = "", Text = { text = "All three. I counted twice. Do you hear that noise? They are shouting your name, and most of them bet against you. A thousand credits, and this came off the wall. Dral won it in this ring. It is yours." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_hpyl", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 7: paid3
+    { __struct_id = 7, Speaker = "", Listener = "", Text = { text = "That is everything that we have. If you get bored, you can have the old rounds again for small money. Teego always has something, and he does not even know what it is." }, Script = "tn_a_05", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "tn_arena", QuestEntry = 70, Sound = "n_gmtwilek_grtm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 25, Active = "", IsChild = 0 },
+    ] },
+    # 8: offer1
+    { __struct_id = 8, Speaker = "", Listener = "", Text = { text = "So you are the new one. I am Kessik, and I open the door. Round one is the Lift Rats. Four of them, and then Brakka Tull with whoever was still asleep. Four hundred if you win. Bring your friends, nobody cares." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_grtm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "tn_c_13", IsChild = 0 },
+        { __struct_id = 2, Index = 12, Active = "tn_c_14", IsChild = 0 },
+        { __struct_id = 3, Index = 13, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 9: offer2
+    { __struct_id = 9, Speaker = "", Listener = "", Text = { text = "Round two came up from under the city. Rakghouls first. Then the big ones, that the Outcasts will not talk about. And then Lockjaw, who had to be folded to fit in the lift. Seven hundred credits." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_scrl", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 15, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 16, Active = "tn_c_13", IsChild = 0 },
+        { __struct_id = 2, Index = 17, Active = "tn_c_14", IsChild = 0 },
+        { __struct_id = 3, Index = 18, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 10: offer3
+    { __struct_id = 10, Speaker = "", Listener = "", Text = { text = "Round three. A few of Murga's guards come first, to make you tired. Then Dral, Grarrk and Sskath, all at the same time. If you have friends, wake them up. A thousand credits, and the prize." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_coml2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 20, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 21, Active = "tn_c_13", IsChild = 0 },
+        { __struct_id = 2, Index = 22, Active = "tn_c_14", IsChild = 0 },
+        { __struct_id = 3, Index = 23, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 11: old
+    { __struct_id = 11, Speaker = "", Listener = "", Text = { text = "The champion is bored? You can have an old round again. A hundred credits for the Rats, two hundred for the beasts, three hundred for Murga's new three. She keeps buying them." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_grtm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 7, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 8, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 9, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 12: bet
+    { __struct_id = 12, Speaker = "", Listener = "", Text = { text = "On yourself? Well, somebody has to. It is double if you win." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_lghm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 10, Active = "tn_c_15", IsChild = 0 },
+        { __struct_id = 1, Index = 15, Active = "tn_c_16", IsChild = 0 },
+        { __struct_id = 2, Index = 20, Active = "tn_c_17", IsChild = 0 },
+        { __struct_id = 3, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 13: in
+    { __struct_id = 13, Speaker = "", Listener = "", Text = { text = "Clear the room! Clear the room! Everybody to the stands! We have a fight!" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_angm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 14, Active = "tn_c_15", IsChild = 0 },
+        { __struct_id = 1, Index = 19, Active = "tn_c_16", IsChild = 0 },
+        { __struct_id = 2, Index = 24, Active = "tn_c_17", IsChild = 0 },
+    ] },
+    # 14: old1
+    { __struct_id = 14, Speaker = "", Listener = "", Text = { text = "To the stands, all of you! We have a fight!" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_angs", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 14, Active = "", IsChild = 0 },
+    ] },
+    # 15: old2
+    { __struct_id = 15, Speaker = "", Listener = "", Text = { text = "To the stands! And somebody open the cages!" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_angs", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 19, Active = "", IsChild = 0 },
+    ] },
+    # 16: old3
+    { __struct_id = 16, Speaker = "", Listener = "", Text = { text = "To the stands! The champion is fighting!" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_angs", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 24, Active = "", IsChild = 0 },
+    ] },
+    # 17: rule1
+    { __struct_id = 17, Speaker = "", Listener = "", Text = { text = "One gong to start, one gong for each wave, and one when it is over. Then I patch you up. The door of the ring stays shut, but if you beg, it opens, and then you lose the round and the bet. Take what you want from the dead. The door brings you back up here." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_coml3", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "tn_c_13", IsChild = 0 },
+        { __struct_id = 2, Index = 12, Active = "tn_c_14", IsChild = 0 },
+        { __struct_id = 3, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 18: rule2
+    { __struct_id = 18, Speaker = "", Listener = "", Text = { text = "One gong to start, one gong for each wave, and one when it is over. Then I patch you up. The door of the ring stays shut, but if you beg, it opens, and then you lose the round and the bet. Take what you want from the dead. The door brings you back up here." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_coml1", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 15, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 16, Active = "tn_c_13", IsChild = 0 },
+        { __struct_id = 2, Index = 17, Active = "tn_c_14", IsChild = 0 },
+        { __struct_id = 3, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 19: rule3
+    { __struct_id = 19, Speaker = "", Listener = "", Text = { text = "One gong to start, one gong for each wave, and one when it is over. Then I patch you up. The door of the ring stays shut, but if you beg, it opens, and then you lose the round and the bet. Take what you want from the dead. The door brings you back up here." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_gmtwilek_coml2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 20, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 21, Active = "tn_c_13", IsChild = 0 },
+        { __struct_id = 2, Index = 22, Active = "tn_c_14", IsChild = 0 },
+        { __struct_id = 3, Index = 6, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: again
+    { __struct_id = 0, Listener = "", Text = { text = "Let me try that again." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 11, Active = "tn_c_01", IsChild = 0 },
+        { __struct_id = 1, Index = 10, Active = "tn_c_17", IsChild = 0 },
+        { __struct_id = 2, Index = 9, Active = "tn_c_16", IsChild = 0 },
+        { __struct_id = 3, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 1: pay1
+    { __struct_id = 1, Listener = "", Text = { text = "I'll take it now." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 2: pay2
+    { __struct_id = 2, Listener = "", Text = { text = "What's left after a rancor?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 5, Active = "", IsChild = 0 },
+    ] },
+    # 3: pay3
+    { __struct_id = 3, Listener = "", Text = { text = "I'll wear it well." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 7, Active = "", IsChild = 0 },
+    ] },
+    # 4: next
+    { __struct_id = 4, Listener = "", Text = { text = "What's next?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 9, Active = "", IsChild = 0 },
+    ] },
+    # 5: next3
+    { __struct_id = 5, Listener = "", Text = { text = "Tell me how it goes." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    # 6: later
+    { __struct_id = 6, Listener = "", Text = { text = "Not yet. I need to get ready." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 7: re1
+    { __struct_id = 7, Listener = "", Text = { text = "Bring me more Lift Rats." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 14, Active = "", IsChild = 0 },
+    ] },
+    # 8: re2
+    { __struct_id = 8, Listener = "", Text = { text = "Open the cages." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 15, Active = "", IsChild = 0 },
+    ] },
+    # 9: re3
+    { __struct_id = 9, Listener = "", Text = { text = "Murga's three." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 16, Active = "", IsChild = 0 },
+    ] },
+    # 10: go1
+    { __struct_id = 10, Listener = "", Text = { text = "I'm ready. Ring the gong." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 13, Active = "", IsChild = 0 },
+    ] },
+    # 11: b51
+    { __struct_id = 11, Listener = "", Text = { text = "[50 credits] I want to bet on myself." }, Script = "tn_a_06", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    # 12: b201
+    { __struct_id = 12, Listener = "", Text = { text = "[200 credits] I want to bet on myself." }, Script = "tn_a_07", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    # 13: rules1
+    { __struct_id = 13, Listener = "", Text = { text = "What are the rules?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    # 14: step1
+    { __struct_id = 14, Listener = "", Text = { text = "(Step into the ring.)" }, Script = "tn_a_08", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 15: go2
+    { __struct_id = 15, Listener = "", Text = { text = "I'm ready. Let them out." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 13, Active = "", IsChild = 0 },
+    ] },
+    # 16: b52
+    { __struct_id = 16, Listener = "", Text = { text = "[50 credits] I want to bet on myself." }, Script = "tn_a_06", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    # 17: b202
+    { __struct_id = 17, Listener = "", Text = { text = "[200 credits] I want to bet on myself." }, Script = "tn_a_07", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    # 18: rules2
+    { __struct_id = 18, Listener = "", Text = { text = "What are the rules?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 18, Active = "", IsChild = 0 },
+    ] },
+    # 19: step2
+    { __struct_id = 19, Listener = "", Text = { text = "(Step into the ring.)" }, Script = "tn_a_09", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 20: go3
+    { __struct_id = 20, Listener = "", Text = { text = "I'm ready for all of them." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 13, Active = "", IsChild = 0 },
+    ] },
+    # 21: b53
+    { __struct_id = 21, Listener = "", Text = { text = "[50 credits] I want to bet on myself." }, Script = "tn_a_06", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    # 22: b203
+    { __struct_id = 22, Listener = "", Text = { text = "[200 credits] I want to bet on myself." }, Script = "tn_a_07", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    # 23: rules3
+    { __struct_id = 23, Listener = "", Text = { text = "What are the rules?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 19, Active = "", IsChild = 0 },
+    ] },
+    # 24: step3
+    { __struct_id = 24, Listener = "", Text = { text = "(Step into the ring.)" }, Script = "tn_a_10", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 25: r_close
+    { __struct_id = 25, Listener = "", Text = { text = "(Step back.)" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }

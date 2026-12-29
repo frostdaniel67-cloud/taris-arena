@@ -1,0 +1,33 @@
+# Somebody who watches the fights.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_bk_bith"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 0, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: bark
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "I play downstairs until midnight. Then I come here, because here nobody asks for the same song twice." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_genbith_comm1", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: r_close
+    { __struct_id = 0, Listener = "", Text = { text = "(Move on.)" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }

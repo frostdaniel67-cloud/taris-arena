@@ -1,0 +1,117 @@
+# Teego Marr, the Rodian who makes up random fights.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_teego"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 1, Active = "tn_c_18" },
+    { __struct_id = 1, Index = 2, Active = "tn_c_19" },
+    { __struct_id = 2, Index = 0, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: hello
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "Teego Marr, maker of matches! Murga plans her fights for months. I look into the cages, I look into the cells, and I see who owes money. That is what you get. How brave do you feel?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_grtm", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 4, Active = "", IsChild = 0 },
+        { __struct_id = 5, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 1: won
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "Did you see their faces? Did you see MY face? The credits are already in your pocket. Keep winning, and I add ten percent every time. Again?" }, Script = "tn_a_11", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_hpyl", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 2: ran
+    { __struct_id = 2, Speaker = "", Listener = "", Text = { text = "You left! In the middle! I had to give people their money back, with my own two hands. Your winning streak is gone. Do you want to try to get it back?" }, Script = "tn_a_11", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_sadl", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 3: how
+    { __struct_id = 3, Speaker = "", Listener = "", Text = { text = "I tell you who is downstairs, and you say yes or no. If you want me to look again, that is twenty credits. If you win, I pay at once, and every win in a row adds ten percent, up to half. If you run, you get nothing." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_coml2", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 4: card
+    { __struct_id = 4, Speaker = "", Listener = "", Text = { text = "Let me see, let me see! <CUSTOM1501> The pay is <CUSTOM1502> credits. Do you like it?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_quem", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 5, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 6, Active = "tn_c_20", IsChild = 0 },
+        { __struct_id = 2, Index = 7, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 5: which
+    { __struct_id = 5, Speaker = "", Listener = "", Text = { text = "Too much? Too little? Tell Teego what you want." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_ques", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    # 6: go
+    { __struct_id = 6, Speaker = "", Listener = "", Text = { text = "Yes! Everybody, to the stands! We have a fight!" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", Sound = "n_grodian_hpys", SoundExists = 1, RepliesList = [
+        { __struct_id = 0, Index = 9, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: t1
+    { __struct_id = 0, Listener = "", Text = { text = "Something quick." }, Script = "tn_a_12", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 1: t2
+    { __struct_id = 1, Listener = "", Text = { text = "A proper fight." }, Script = "tn_a_13", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 2: t3
+    { __struct_id = 2, Listener = "", Text = { text = "The worst that you have." }, Script = "tn_a_14", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 3: t4
+    { __struct_id = 3, Listener = "", Text = { text = "Surprise me." }, Script = "tn_a_15", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 4: how
+    { __struct_id = 4, Listener = "", Text = { text = "How does this work?" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    # 5: fight
+    { __struct_id = 5, Listener = "", Text = { text = "I'll take it." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    # 6: again
+    { __struct_id = 6, Listener = "", Text = { text = "[20 credits] Look again." }, Script = "tn_a_16", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    # 7: other
+    { __struct_id = 7, Listener = "", Text = { text = "I want a different kind of fight." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", EntriesList = [
+        { __struct_id = 0, Index = 5, Active = "", IsChild = 0 },
+    ] },
+    # 8: bye
+    { __struct_id = 8, Listener = "", Text = { text = "Maybe later." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 9: step
+    { __struct_id = 9, Listener = "", Text = { text = "(Step into the ring.)" }, Script = "tn_a_17", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }

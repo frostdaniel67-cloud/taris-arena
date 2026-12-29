@@ -1,0 +1,17 @@
+# The quest in the player's journal. A higher number replaces a lower one.
+# Win() in tn_inc_ring.nss sets 20, 40 and 60, which are the round times 20.
+record = "k1:override/jrl/global"
+
+[fields.Categories]
+add = [
+  { Tag = "tn_arena", Name = { text = "Arena Nights" }, Priority = 2, PlanetID = -1, PlotIndex = -1, Picture = 65535, XP = 0, Comment = "", EntryList = [
+    { ID = 10, Text = { text = "A Duros called Dunn guards a door in the Lower City cantina. Behind it, a lift goes up to the duel ring of Ajuur the Hutt, where his cousin Murga runs her own fights at night. I should talk to Murga in the back room." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 15, Text = { text = "My name is on Murga's list. Kessik Vaan, the Twi'lek in the middle of the back room, opens the ring. The first round is a gang called the Lift Rats, for 400 credits. If I knock on the door of the ring during a round, I lose it." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 20, Text = { text = "The Lift Rats are dead, and the crowd knows my name. The door of the ring leads back up. Kessik Vaan owes me 400 credits." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 30, Text = { text = "Kessik Vaan has my second round ready: beasts from under the city, for 700 credits. They come in three waves, and the last one is a young rancor called Lockjaw. Oomo Bel, the Ithorian, sells medpacs." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 40, Text = { text = "Lockjaw is dead. The door of the ring leads back up. Kessik Vaan owes me 700 credits." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 50, Text = { text = "The last round is Murga's own three: Dral the Mandalorian, Grarrk the Wookiee, and Sskath the Trandoshan. They fight side by side, after a few of Murga's guards. The pay is 1,000 credits, and the prize on the wall." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 60, Text = { text = "I have beaten Murga's three. The door of the ring leads back up. Kessik Vaan has 1,000 credits and a prize for me." }, End = 0, XP_Percentage = 0.0 },
+    { ID = 70, Text = { text = "I am the champion of the nights. Kessik lets me fight the old rounds again for small money, Teego Marr makes up random fights, and Sira Dol takes bets on fights to watch. None of it will be here for me once I leave Taris." }, End = 1, XP_Percentage = 0.0 },
+  ] },
+]

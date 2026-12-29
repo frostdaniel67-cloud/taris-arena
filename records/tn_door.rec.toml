@@ -1,0 +1,44 @@
+# The door of the ring, while somebody fights.
+#
+# EntryList has what the character says, and ReplyList has what the player can
+# say. Both are counted from 0, and the comment above each line has its number
+# and a name. Active is the script that decides whether a line is offered. The
+# game takes the first line of a list whose script agrees. Sound is the voice.
+[[records]]
+record = "k1:override/dlg/tn_door"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 1, Active = "tn_c_30" },
+    { __struct_id = 1, Index = 0, Active = "" },
+] }
+
+EntryList = { add = [
+    # 0: fight
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "The door is shut until the last gong. If you knock, you lose the round." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    # 1: watch
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "They are still fighting. If you leave, you lose your bet." }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "", RepliesList = [
+        { __struct_id = 0, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 2, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    # 0: out
+    { __struct_id = 0, Listener = "", Text = { text = "(Knock, and give up the round.)" }, Script = "tn_a_28", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 1: outw
+    { __struct_id = 1, Listener = "", Text = { text = "(Leave.)" }, Script = "tn_a_29", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+    # 2: stay
+    { __struct_id = 2, Listener = "", Text = { text = "(Turn around.)" }, Script = "", Delay = 4294967295, WaitFlags = 0, FadeType = 0, Quest = "" },
+] }
